@@ -21,7 +21,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Dots (junctions):** 1
 - **Wiring (first pass):** 193 connected wire groups from 1,513 runs
 
-Every curve, box, word and wire group: [1984 - ST - 14-107-02-002 - UPPER STEREO INPUT MODULES SCHEMA TIC (traced).json](1984%20-%20ST%20-%2014-107-02-002%20-%20UPPER%20STEREO%20INPUT%20MODULES%20SCHEMA%20TIC%20%28traced%29.json) (the CAD file: `1984 - ST - 14-107-02-002 - UPPER STEREO INPUT MODULES SCHEMA TIC (traced).dxf`).
+Every curve, box, word and wire group: [1984 - ST - [DWG 14-107-02-002] - UPPER STEREO INPUT MODULES SCHEMA TIC (traced).json](1984%20-%20ST%20-%20%5BDWG%2014-107-02-002%5D%20-%20UPPER%20STEREO%20INPUT%20MODULES%20SCHEMA%20TIC%20%28traced%29.json) (the CAD file: `1984 - ST - [DWG 14-107-02-002] - UPPER STEREO INPUT MODULES SCHEMA TIC (traced).dxf`).
 
 ## Full text
 
@@ -68,5 +68,5 @@ J
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - 14-107-02-002 - UPPER STEREO INPUT MODULES SCHEMA TIC.jpg","sha256":"cc093cf7aa5c6d11cf00766fa0ba3d328cf864e59c31972d8cd9054e6870ff74","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-107-02-002","type":"schematic","title":"Upper Stereo Input Modules Schema Tic","issue":"2"}],"text":["\" 8","an5 Xnv Xny ens 8n5 Xnv 0105","# HM","3 8 89 0 52*9 62*01 Iczi","288 88 883","3 8 8","3","91'51 0z'61 92\"5Z 01\"6 91*51 01*LL 2r 12 2i\" oici 81*LI 0<'64","174","7 1 1","7","1 1","g"]}],"drawing":{"svg":"_traces/cc093cf7aa5c6d11.svg","viewBox":[2000,1414],"rotate":270,"number":"14-107-02-002","title":"Upper Stereo Input Modules Schema Tic","dtype":"02","outlines":"see _traces/cc093cf7aa5c6d11.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/cc093cf7aa5c6d11.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - [DWG 14-107-02-002] - UPPER STEREO INPUT MODULES SCHEMA TIC.jpg","sha256":"cc093cf7aa5c6d11cf00766fa0ba3d328cf864e59c31972d8cd9054e6870ff74","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-107-02-002","type":"schematic","title":"Upper Stereo Input Modules Schema Tic","issue":"2"}],"text":["\" 8","an5 Xnv Xny ens 8n5 Xnv 0105","# HM","3 8 89 0 52*9 62*01 Iczi","288 88 883","3 8 8","3","91'51 0z'61 92\"5Z 01\"6 91*51 01*LL 2r 12 2i\" oici 81*LI 0<'64","174","7 1 1","7","1 1","g"]}],"drawing":{"svg":"_traces/cc093cf7aa5c6d11.svg","viewBox":[2000,1414],"rotate":270,"number":"14-107-02-002","title":"Upper Stereo Input Modules Schema Tic","dtype":"02","outlines":"see _traces/cc093cf7aa5c6d11.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/cc093cf7aa5c6d11.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```

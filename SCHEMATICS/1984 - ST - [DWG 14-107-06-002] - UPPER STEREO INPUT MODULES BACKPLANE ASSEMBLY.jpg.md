@@ -19,7 +19,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Closed boxes:** 21
 - **Dots (junctions):** 1
 
-Every curve, box, word and wire group: [1984 - ST - 14-107-06-002 - UPPER STEREO INPUT MODULES BACKPLANE ASSEMBLY (traced).json](1984%20-%20ST%20-%2014-107-06-002%20-%20UPPER%20STEREO%20INPUT%20MODULES%20BACKPLANE%20ASSEMBLY%20%28traced%29.json) (the CAD file: `1984 - ST - 14-107-06-002 - UPPER STEREO INPUT MODULES BACKPLANE ASSEMBLY (traced).dxf`).
+Every curve, box, word and wire group: [1984 - ST - [DWG 14-107-06-002] - UPPER STEREO INPUT MODULES BACKPLANE ASSEMBLY (traced).json](1984%20-%20ST%20-%20%5BDWG%2014-107-06-002%5D%20-%20UPPER%20STEREO%20INPUT%20MODULES%20BACKPLANE%20ASSEMBLY%20%28traced%29.json) (the CAD file: `1984 - ST - [DWG 14-107-06-002] - UPPER STEREO INPUT MODULES BACKPLANE ASSEMBLY (traced).dxf`).
 
 ## Full text
 
@@ -41,5 +41,5 @@ To
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - 14-107-06-002 - UPPER STEREO INPUT MODULES BACKPLANE ASSEMBLY.jpg","sha256":"d843ef94ff5981bb80ae5e1ef0f179fa91adf00d1fd78ec6161990f0b7651462","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-107-06-002","type":"component layout","title":"Upper Stereo Input Modules Backplane Assembly","issue":"2"}],"text":["8j","Ie] Ilol Iol","LJ LJ 17","8","h","7 g"]}],"drawing":{"svg":"_traces/d843ef94ff5981bb.svg","viewBox":[2000,1414],"rotate":270,"number":"14-107-06-002","title":"Upper Stereo Input Modules Backplane Assembly","dtype":"06","outlines":"see _traces/d843ef94ff5981bb.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - [DWG 14-107-06-002] - UPPER STEREO INPUT MODULES BACKPLANE ASSEMBLY.jpg","sha256":"d843ef94ff5981bb80ae5e1ef0f179fa91adf00d1fd78ec6161990f0b7651462","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-107-06-002","type":"component layout","title":"Upper Stereo Input Modules Backplane Assembly","issue":"2"}],"text":["8j","Ie] Ilol Iol","LJ LJ 17","8","h","7 g"]}],"drawing":{"svg":"_traces/d843ef94ff5981bb.svg","viewBox":[2000,1414],"rotate":270,"number":"14-107-06-002","title":"Upper Stereo Input Modules Backplane Assembly","dtype":"06","outlines":"see _traces/d843ef94ff5981bb.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```

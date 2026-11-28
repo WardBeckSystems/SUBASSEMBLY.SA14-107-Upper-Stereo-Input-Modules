@@ -1,0 +1,66 @@
+{
+ "drawing": "Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - [DWG 14-107-06-001] - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY.jpg",
+ "version": 1,
+ "trace": "_traces/7a1a875f9b9a49f5.svg",
+ "sheet": {
+  "number": "14-107-06-001",
+  "title": "Upper Mono Input Modules Backplane Assembly",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 270,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 18.6, 431.8, 305.1],
+ "outlines": {
+  "line": {"rings": 645, "straight": {"n": 4060, "mm": 8468.8}, "curved": {"n": 964, "mm": 942.6}},
+  "text": {"rings": 87, "straight": {"n": 557, "mm": 473.4}, "curved": {"n": 161, "mm": 189.5}}
+ },
+ "circles": [
+  {"c": [247.9, 197.0], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [130.4, 123.6], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [335.7, 196.9], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [159.9, 123.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [42.3, 124.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [306.5, 197.0], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [130.8, 197.9], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [160.1, 197.6], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [72.0, 198.3], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [71.6, 124.0], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [335.9, 122.6], "r": 1.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [383.7, 50.7], "r": 1.3, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [189.5, 197.3], "r": 1.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [42.7, 198.6], "r": 1.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4},
+  {"c": [101.1, 123.7], "r": 1.2, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.4}
+ ],
+ "boxes": [
+  {"mm": [46.6, 218.7, 87.7, 222.2], "w": 41.0, "h": 3.5, "from": "ring"},
+  {"mm": [317.6, 217.4, 358.4, 220.6], "w": 40.8, "h": 3.2, "from": "ring"},
+  {"mm": [39.7, 196.5, 45.8, 200.8], "w": 6.0, "h": 4.3, "from": "ring"},
+  {"mm": [68.2, 121.6, 75.4, 200.8], "w": 7.2, "h": 79.2, "from": "ring"},
+  {"mm": [68.9, 196.3, 75.1, 200.6], "w": 6.3, "h": 4.3, "from": "ring"},
+  {"mm": [98.2, 196.0, 104.5, 200.4], "w": 6.3, "h": 4.3, "from": "ring"},
+  {"mm": [126.9, 121.1, 134.3, 200.4], "w": 7.3, "h": 79.2, "from": "ring"},
+  {"mm": [127.8, 195.8, 133.9, 200.1], "w": 6.0, "h": 4.3, "from": "ring"},
+  {"mm": [157.2, 195.4, 163.2, 199.7], "w": 6.0, "h": 4.3, "from": "ring"},
+  {"mm": [186.3, 195.2, 192.6, 199.5], "w": 6.3, "h": 4.3, "from": "ring"},
+  {"mm": [361.8, 194.7, 367.9, 199.1], "w": 6.0, "h": 4.4, "from": "ring"},
+  {"mm": [39.1, 122.2, 45.3, 126.5], "w": 6.3, "h": 4.3, "from": "ring"},
+  {"mm": [68.4, 122.0, 74.7, 126.1], "w": 6.3, "h": 4.1, "from": "ring"},
+  {"mm": [341.8, 32.4, 344.0, 35.0], "w": 2.2, "h": 2.6, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [{"c": [74.1, 193.9], "r": 0.6, "lines": 0}, {"c": [308.6, 192.5], "r": 0.6, "lines": 0}, {"c": [306.6, 122.6], "r": 1.0, "lines": 0}],
+ "summary": [
+  "- **Sheet:** component layout 14-107-06-001, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 0–432 mm across, 19–305 mm up",
+  "- **Outlines:** line 645 rings, 4,060 straight (8,469 mm) / 964 curved (943 mm); text 87 rings, 557 straight (473 mm) / 161 curved (190 mm)",
+  "- **Circles and arcs:** 15 circles, 0 arcs; largest r 1.4 @ (247.9, 197.0), r 1.4 @ (130.4, 123.6), r 1.4 @ (335.7, 196.9), r 1.4 @ (159.9, 123.3)",
+  "- **Closed boxes:** 14",
+  "- **Dots (junctions):** 3"
+ ]
+}

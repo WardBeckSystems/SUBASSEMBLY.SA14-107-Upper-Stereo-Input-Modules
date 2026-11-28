@@ -19,7 +19,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Closed boxes:** 14
 - **Dots (junctions):** 3
 
-Every curve, box, word and wire group: [1984 - ST - 14-107-06-001 - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY (traced).json](1984%20-%20ST%20-%2014-107-06-001%20-%20UPPER%20MONO%20INPUT%20MODULES%20BACKPLANE%20ASSEMBLY%20%28traced%29.json) (the CAD file: `1984 - ST - 14-107-06-001 - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY (traced).dxf`).
+Every curve, box, word and wire group: [1984 - ST - [DWG 14-107-06-001] - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY (traced).json](1984%20-%20ST%20-%20%5BDWG%2014-107-06-001%5D%20-%20UPPER%20MONO%20INPUT%20MODULES%20BACKPLANE%20ASSEMBLY%20%28traced%29.json) (the CAD file: `1984 - ST - [DWG 14-107-06-001] - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY (traced).dxf`).
 
 ## Full text
 
@@ -40,5 +40,5 @@ ol:
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - 14-107-06-001 - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY.jpg","sha256":"7a1a875f9b9a49f5d2bdbefc921cacf63d4818fe011fe0d04c08d35ff7d9e16a","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-107-06-001","type":"component layout","title":"Upper Mono Input Modules Backplane Assembly","issue":"2"}],"text":["78 2","Iol Ilo","3 1 H","1","7"]}],"drawing":{"svg":"_traces/7a1a875f9b9a49f5.svg","viewBox":[2000,1414],"rotate":270,"number":"14-107-06-001","title":"Upper Mono Input Modules Backplane Assembly","dtype":"06","outlines":"see _traces/7a1a875f9b9a49f5.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1980-1989/ST console mono and st schematics for back planes/1984 - ST - [DWG 14-107-06-001] - UPPER MONO INPUT MODULES BACKPLANE ASSEMBLY.jpg","sha256":"7a1a875f9b9a49f5d2bdbefc921cacf63d4818fe011fe0d04c08d35ff7d9e16a","kind":"console","models":["ST console mono and st schematics for back planes"],"year":1984,"pages":1,"order":[{"page":1,"title_block":[{"number":"14-107-06-001","type":"component layout","title":"Upper Mono Input Modules Backplane Assembly","issue":"2"}],"text":["78 2","Iol Ilo","3 1 H","1","7"]}],"drawing":{"svg":"_traces/7a1a875f9b9a49f5.svg","viewBox":[2000,1414],"rotate":270,"number":"14-107-06-001","title":"Upper Mono Input Modules Backplane Assembly","dtype":"06","outlines":"see _traces/7a1a875f9b9a49f5.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```
