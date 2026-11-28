@@ -6,15 +6,6 @@ Ward-Beck Systems sub-assembly SA14-107. A circuit-board assembly used inside mo
 
 [M405P](https://wardbecksystems.github.io/WBSps.ca/PAGES/M405P.html)
 
-| Folder | What is in it |
-|---|---|
-| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
-| [MECHANICAL/](MECHANICAL/) | board outlines, brackets, assemblies |
-| [KICAD/](KICAD/) | the board files converted to KiCad (one folder per board issue), top and bottom renders |
-| [MANUALS/](MANUALS/) | parts lists, manual pages |
-| [PHOTOS/](PHOTOS/) | photographs of the board |
-| [OCR/](OCR/) | the note of every file |
-
 ## Drawings (in the module and console repos)
 
 - [1984 - ST - 14-107-02-001 - UPPER MONO INPUT MODULES SCHEMATIC.jpg](https://wardbecksystems.github.io/WBSps.ca/Consoles/1980-1989/ST%20console%20mono%20and%20st%20schematics%20for%20back%20planes/1984%20-%20ST%20-%2014-107-02-001%20-%20UPPER%20MONO%20INPUT%20MODULES%20SCHEMATIC.jpg)
