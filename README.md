@@ -6,6 +6,10 @@ Ward-Beck Systems sub-assembly SA14-107. A circuit-board assembly used inside mo
 
 [M405P](https://wardbecksystems.github.io/WBSps.ca/PAGES/M405P.html)
 
+| Folder | What is in it |
+|---|---|
+| [SCHEMATICS/](SCHEMATICS/) | schematics, component layouts, OrCAD projects (SCHEMATICS/ORCAD) |
+
 ## Variants
 
 Drawing numbers read `14-107-tt-sss`: tt the kind of drawing (02 schematic, 06 component layout …), sss the variant (001 this board, 002 A, 003 B …).
